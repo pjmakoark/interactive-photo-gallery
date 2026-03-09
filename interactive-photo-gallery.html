@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Interactive Photo Gallery</h1>
+
+        <div id="image">
+            Hover over an image below to display here.
+        </div>
+
+        <div class="thumbnails">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop"
+                alt="Misty Mountains" class="thumbnail" onmouseover="upDate(this)" onmouseout="undo()">
+
+            <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=400&h=300&fit=crop"
+                alt="Tropical Beach" class="thumbnail" onmouseover="upDate(this)" onmouseout="undo()">
+
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=400&h=300&fit=crop"
+                alt="Autumn Forest" class="thumbnail" onmouseover="upDate(this)" onmouseout="undo()">
+
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=400&h=300&fit=crop"
+                alt="City Skyline" class="thumbnail" onmouseover="upDate(this)" onmouseout="undo()">
+
+            <img src="https://images.unsplash.com/photo-1542401886-65d6c61db217?w=400&h=300&fit=crop" alt="Desert Dunes"
+                class="thumbnail" onmouseover="upDate(this)" onmouseout="undo()">
+
+            <img src="https://images.unsplash.com/photo-1488415032361-b7e238421f1b?w=400&h=300&fit=crop"
+                alt="Northern Lights" class="thumbnail" onmouseover="upDate(this)" onmouseout="undo()">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
